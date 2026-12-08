@@ -1,0 +1,14 @@
+// Replace the sample records below with the college's real staff and publications.
+const staff = [
+ {id:'S001',name:'Dr. Ahmed Hassan',nameAr:'د. أحمد حسن',initials:'AH',role:'Associate Professor',roleAr:'أستاذ مساعد',program:'Computer Science',interests:'Artificial Intelligence, Machine Learning, Computer Vision',scholar:'https://scholar.google.com/',orcid:'https://orcid.org/'},
+ {id:'S002',name:'Dr. Mona Ali',nameAr:'د. منى علي',initials:'MA',role:'Assistant Professor',roleAr:'مدرس',program:'Information Systems',interests:'Data Analytics, Business Intelligence, Digital Transformation',scholar:'https://scholar.google.com/',orcid:'https://orcid.org/'},
+ {id:'S003',name:'Dr. Omar Khaled',nameAr:'د. عمر خالد',initials:'OK',role:'Lecturer',roleAr:'مدرس',program:'Cybersecurity',interests:'Network Security, Digital Forensics, Blockchain',scholar:'https://scholar.google.com/',orcid:'https://orcid.org/'}
+];
+const publications = [
+ {id:'P001',title:'A Trust-Aware Framework for Secure Multi-UAV Sensor Networks',authors:'Ahmed Hassan, Omar Khaled',year:2026,type:'Journal Article',journal:'International Journal of Intelligent Systems',program:'Computer Science',quartile:'Q1',scopus:true,keywords:'UAV trust security sensor networks artificial intelligence',doi:'https://doi.org/',pdf:''},
+ {id:'P002',title:'Machine Learning for Early Detection of Network Intrusions',authors:'Omar Khaled',year:2025,type:'Journal Article',journal:'Journal of Cybersecurity Research',program:'Cybersecurity',quartile:'Q2',scopus:true,keywords:'machine learning intrusion detection cybersecurity',doi:'https://doi.org/',pdf:''},
+ {id:'P003',title:'Business Intelligence Adoption in Higher Education Institutions',authors:'Mona Ali',year:2025,type:'Conference Paper',journal:'International Conference on Information Systems',program:'Information Systems',quartile:'',scopus:true,keywords:'business intelligence higher education adoption',doi:'',pdf:''},
+ {id:'P004',title:'Explainable Deep Learning for Medical Image Classification',authors:'Ahmed Hassan',year:2024,type:'Journal Article',journal:'Applied Artificial Intelligence',program:'Computer Science',quartile:'Q1',scopus:true,keywords:'XAI deep learning medical imaging',doi:'https://doi.org/',pdf:''},
+ {id:'P005',title:'Blockchain-Based Academic Credential Verification',authors:'Mona Ali, Omar Khaled',year:2024,type:'Journal Article',journal:'Information Systems Frontiers',program:'Information Systems',quartile:'Q1',scopus:true,keywords:'blockchain credentials verification education',doi:'https://doi.org/',pdf:''},
+ {id:'P006',title:'A Comparative Study of Cloud Resource Scheduling Algorithms',authors:'Ahmed Hassan, Mona Ali',year:2023,type:'Journal Article',journal:'Computing Research Letters',program:'Computer Science',quartile:'Q3',scopus:true,keywords:'cloud computing scheduling algorithms',doi:'https://doi.org/',pdf:''}
+];
